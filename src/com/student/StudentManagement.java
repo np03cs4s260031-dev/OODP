@@ -16,7 +16,13 @@ public class StudentManagement {
 		
 		displayInfo();
 		
+<<<<<<< HEAD
 		searchStudent();
+=======
+		searchStudent("Ramesh");
+		
+		deleteStudent("Bisakha");
+>>>>>>> feature-delete
 	}
 	
 	public static void addStudent(String name) {
@@ -29,7 +35,11 @@ public class StudentManagement {
 			System.out.println(student);
 		}
 	}
+<<<<<<< HEAD
 	public void searchStudent(String name) {
+=======
+	public static void searchStudent(String name) {
+>>>>>>> feature-delete
 		
 		if(students.contains(name)) {
 			System.out.println(name+ "Found");
@@ -38,5 +48,16 @@ public class StudentManagement {
 			System.out.println(name+ "not found");
 		}
 	}
+<<<<<<< HEAD
+=======
+	public static void deleteStudent(String name) {
+		if(students.remove(name)) {
+			System.out.println(name+ "record deleted successfully");
+		}
+		else {
+			System.out.println(name+ "record not found");
+		}
+	}
+>>>>>>> feature-delete
 
 }
