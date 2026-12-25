@@ -15,6 +15,8 @@ public class StudentManagement {
 		addStudent("Bisakha");
 		
 		displayInfo();
+		
+		searchStudent();
 	}
 	
 	public static void addStudent(String name) {
@@ -25,6 +27,15 @@ public class StudentManagement {
 		System.out.println("Student list:");
 		for(String student: students) {
 			System.out.println(student);
+		}
+	}
+	public void searchStudent(String name) {
+		
+		if(students.contains(name)) {
+			System.out.println(name+ "Found");
+		}
+		else {
+			System.out.println(name+ "not found");
 		}
 	}
 
