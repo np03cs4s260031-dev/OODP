@@ -4,7 +4,7 @@ public class StudentManagement {
 	
 	static ArrayList<String> students = new ArrayList<>();
 	public static void main(String[] args) {
-		System.out.println("Student Management System");
+		System.out.println("welcome to Student Management System");
 		System.out.println("....................");
 		
 		addStudent("Ronisha");
@@ -19,7 +19,7 @@ public class StudentManagement {
 	
 	public static void addStudent(String name) {
 		students.add(name);
-		System.out.println(name+"added successfully");
+		System.out.println(name+ "added successfully");
 	}
 	public static void displayInfo() {
 		System.out.println("Student list:");
